@@ -32,3 +32,21 @@ RepoViva-AI/
 ├── frontend/
 ├── sample-project/
 └── .gitignore
+
+## 🌐 Live Demo
+
+**Frontend Website:**  
+https://repoviva-ai-frontend.onrender.com
+
+**Backend API Documentation:**  
+https://repoviva-ai-backend.onrender.com/docs
+
+**GitHub Repository:**  
+https://github.com/chinmaya-sri/RepoViva-AI
+
+## 🚀 Deployment Status
+
+- Frontend deployed successfully on Render.
+- Backend deployed successfully on Render.
+- GitHub repository analysis tested successfully.
+- Analysis report download tested successfully.
