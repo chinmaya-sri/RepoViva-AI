@@ -2,9 +2,9 @@
 
 ### AI-Powered Repository Analysis and Skill Assessment Platform
 
-RepoViva AI analyzes GitHub repositories and ZIP-based projects to identify programming languages, evaluate coding skills, generate viva questions, and create practical assessments.
+RepoViva AI is an AI-powered repository analysis platform that analyzes GitHub repositories and ZIP-based projects to identify programming languages, evaluate coding skills, generate viva questions, and create practical assessments.
 
-## Features
+## 🌟 Features
 
 - GitHub repository analysis
 - ZIP project upload and analysis
@@ -15,7 +15,7 @@ RepoViva AI analyzes GitHub repositories and ZIP-based projects to identify prog
 - Practical assessment generation
 - Downloadable analysis reports
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - FastAPI
@@ -24,14 +24,26 @@ RepoViva AI analyzes GitHub repositories and ZIP-based projects to identify prog
 - JavaScript
 - Git and GitHub
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 RepoViva-AI/
+│
 ├── backend/
+│   ├── app/
+│   └── requirements.txt
+│
 ├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
 ├── sample-project/
-└── .gitignore
+│
+├── .gitignore
+├── Procfile
+└── README.md
+```
 
 ## 🌐 Live Demo
 
@@ -44,9 +56,12 @@ https://repoviva-ai-backend.onrender.com/docs
 **GitHub Repository:**  
 https://github.com/chinmaya-sri/RepoViva-AI
 
-## 🚀 Deployment Status
+## 🚀 Deployment
 
-- Frontend deployed successfully on Render.
-- Backend deployed successfully on Render.
-- GitHub repository analysis tested successfully.
-- Analysis report download tested successfully.
+The application is deployed using Render.
+
+- Frontend hosted as a Render Static Site.
+- Backend hosted as a Render Web Service.
+- Frontend connected to the deployed FastAPI backend.
+
+## 🧪 Tested Features
