@@ -325,7 +325,7 @@ document.addEventListener("DOMContentLoaded", function () {
         formData.append("file", file);
 
         await sendAnalysisRequest(
-            "http://127.0.0.1:8000/repository/analyze",
+            "https://repoviva-ai-backend.onrender.com/repository/analyze",
             {
                 method: "POST",
                 body: formData
@@ -362,7 +362,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         await sendAnalysisRequest(
-            "http://127.0.0.1:8000/repository/analyze-github",
+            "https://repoviva-ai-backend.onrender.com/repository/analyze-github",
             {
                 method: "POST",
 
