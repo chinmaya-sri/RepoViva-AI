@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+python-dotenv
+PyGithub
+tree-sitter
+tree-sitter-python
+tree-sitter-javascript
+requests

@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Test ZIP files
+invalid.zip
+sample-project.zip
+
+# Generated files
+*.log
+.DS_Store
